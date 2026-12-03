@@ -1,7 +1,10 @@
 # Raciocínio Probabilístico — Rede bayesiana do farol de bicicleta
 
-Trabalho de Metodologias Ativas da disciplina **Inteligência Artificial** (UFAM / IComp),
-prof. Edjard Mota.
+Trabalho de Metodologias Ativas da disciplina **Inteligência Artificial** (UFAM / IComp).
+
+**Professor:** Edjard Mota  
+**Aluno:** Paulo Ricardo Lima de Souza  
+**Turma:** CB01
 
 O objetivo é montar uma rede bayesiana para diagnosticar um farol de bicicleta movido a dínamo.
 
